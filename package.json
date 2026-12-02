@@ -1,0 +1,15 @@
+{
+  "name": "websocket-backend-notes",
+  "version": "1.0.0",
+  "private": true,
+  "description": "面向后端开发者的 WebSocket 复习笔记与本地实验",
+  "type": "module",
+  "engines": { "node": ">=24" },
+  "scripts": {
+    "test": "node --test --test-timeout=15000 labs/*.test.mjs",
+    "demo": "node demo/server.mjs"
+  },
+  "dependencies": {
+    "ws": "8.23.1"
+  }
+}
